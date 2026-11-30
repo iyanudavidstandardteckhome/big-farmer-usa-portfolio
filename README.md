@@ -36,6 +36,18 @@ Big Farmer USA is a responsive portfolio concept for a wholesale farm-sourcing b
 
 Product concept, requirements, content direction, and iterative review by **Iyanu David Adebowale**, implemented with AI coding assistance.
 
+## Run the site
+
+The static website source is included in this repository. From the project folder, start a local HTTP server:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000`. No build step is required.
+
+The inquiry forms need a separately configured Supabase Edge Function. Copy `public-config.example.js` to `public-config.js` and enter the function URL and **public/publishable** key for your own project. Never put a Supabase service-role key or other server secret in a browser file. Without configuration, the catalog and demo cart still work; lead submission remains unavailable.
+
 ## Demo scope
 
 This project is a **portfolio concept, not a live marketplace**. Product names, pack sizes, prices, discounts, and coupons are illustrative; inventory, farm origins, certifications, delivery, and supply are not verified. Farm and worker photos are illustrative and do not establish an affiliation with Big Farmer USA.
