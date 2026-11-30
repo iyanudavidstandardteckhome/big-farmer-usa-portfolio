@@ -1,0 +1,4 @@
+project_id = "big-farmer-usa"
+
+[functions.submit-lead]
+verify_jwt = false
