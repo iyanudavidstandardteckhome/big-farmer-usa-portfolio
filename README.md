@@ -1,47 +1,43 @@
-# Big Farmer USA
+# BIG FARMER USA
 
-**A responsive farm-to-market sourcing concept and interactive commerce demo.**
+### A farm-to-market concept built around a better buyer journey.
 
-[Open the live demo](https://bigfarmerusa.netlify.app) · [Explore the farm-inputs guide](https://bigfarmerusa.netlify.app/farm-inputs.html)
+<p align="center">
+  <a href="https://bigfarmerusa.netlify.app"><strong>OPEN THE LIVE DEMO →</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://bigfarmerusa.netlify.app/farm-inputs.html">Explore the farm-inputs guide</a>
+</p>
 
-Big Farmer USA is a portfolio concept for a wholesale farm-sourcing business. It demonstrates how visitors might explore a crop catalog, compare sample pack prices, try a buyer journey, and start an inquiry.
+<p align="center">
+  <img src="homepage.png" alt="Big Farmer USA homepage featuring a refined farm-to-market concept" width="100%">
+</p>
 
-## Screenshots
+Big Farmer USA is a responsive portfolio concept for a wholesale farm-sourcing business. The experience takes a visitor from the farm story to crop discovery, sample pricing, a guided cart, and a buyer inquiry—designed to make the next step clear.
 
-### Homepage
+## Explore the experience
 
-![Big Farmer USA homepage](homepage.png)
+| Discover the catalog | Try the buyer flow |
+|---|---|
+| Search and browse 1,060 illustrative listings across 212 crop names and five sample pack sizes. Compare sample regular and sale prices. | Add sample products, adjust quantities, review the cart, and see how a simulated return-buyer coupon is presented. |
+| ![Product catalog with sample pack prices](product-catalog.png) | ![Illustrative checkout flow with sample totals](demo-checkout.png) |
 
-### Product catalog
+## What I built
 
-![Illustrative crop listings with sample pack prices](product-catalog.png)
+- **A buyer-focused path:** Clear navigation from farm storytelling to catalog, cart, and inquiry.
+- **Product discovery:** Search, category filters, price sorting, nutrition context, and common kitchen uses.
+- **Interactive demo cart:** Pack quantities, sample totals, simulated coupon logic, and assistant-led product lookup.
+- **A guided site assistant:** Finds sample products and prices, suggests larger pack sizes, manages the demo cart, and links visitors to relevant sections.
+- **Farm story and resources:** Responsive field, machinery, harvest, and team galleries; accessible image viewer; and a practical farm-inputs guide.
+- **Responsive interface:** Layouts adapt across desktop and mobile screens.
 
-### Demo checkout
+## Build
 
-![Demo checkout showing sample totals and a simulated coupon](demo-checkout.png)
+**HTML · CSS · JavaScript · Supabase Edge Functions · Netlify**
 
-## Project highlights
+Product concept, requirements, content direction, and iterative review by **Iyanu David Adebowale**, implemented with AI coding assistance.
 
-- **Catalog:** 1,060 illustrative listings generated from 212 crop names across five sample pack sizes, with search, category filters, price sorting, and general food-use notes.
-- **Buyer flow:** Adjustable demo-cart quantities, sample regular and sale prices, and a simulated one-use coupon for a later demo checkout.
-- **Guided assistant:** A scripted, in-browser helper that can find listings and prices, suggest larger packs, manage the demo cart, and navigate to site sections.
-- **Farm story:** Responsive farm-life and harvest galleries, a full-size image viewer, and a practical farm-inputs resource page.
-- **Inquiry path:** Consent-based buyer inquiry flow for starting a sourcing conversation.
-- **Responsive interface:** Designed to adapt across desktop and mobile layouts.
+## Demo scope
 
-## Role and implementation
+This project is a **portfolio concept, not a live marketplace**. Product names, pack sizes, prices, discounts, and coupons are illustrative; inventory, farm origins, certifications, delivery, and supply are not verified. Farm and worker photos are illustrative and do not establish an affiliation with Big Farmer USA.
 
-- **Role:** Project concept, requirements, content direction, and iterative review, implemented with AI coding assistance.
-- **Frontend:** HTML, CSS, and JavaScript.
-- **Lead capture:** Supabase Edge Function.
-- **Hosting:** Netlify.
-
-## Demo scope and limitations
-
-This is a **portfolio demonstration, not a live marketplace**. Catalog listings, pack sizes, prices, and discounts are illustrative; no inventory, farm origins, certifications, delivery, or supply are verified. The images are illustrative and do not establish that the pictured farms or workers belong to Big Farmer USA.
-
-The cart and checkout do not place orders or accept payment. Coupons are simulated, stored in the visitor’s browser, and have no cash value. The assistant is scripted—not a live AI agent—and cannot check stock. No active affiliate links or paid product placements are included.
-
----
-
-*Built as an interactive portfolio concept to demonstrate a clear, buyer-focused farm-sourcing experience.*
+The cart and checkout do not place orders or accept payment. Coupons are simulated, stored in the visitor’s browser, and have no cash value. The assistant is scripted—not live AI—and cannot check stock. There are no active affiliate links or paid product placements.
